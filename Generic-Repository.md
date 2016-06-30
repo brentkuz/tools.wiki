@@ -2,6 +2,17 @@
 This is an implementation of a generic repository that I built to be used specifically with Entity Framework. It works nicely for clean layers that mostly handle CRUD operations on defined entities. I actually built this to be used with the Unit of Work pattern, but have never had a project that would benefit from the increased complexity.
 
 Example:
+Say I have this type in my app:
+
+    class Person
+    {
+        public int ID { get; set; }
+        public string Name { get; set; }
+        public int Age { get; set; }
+
+        public Person() { }
+    } 
+
 First, I create an instance of the repository with the type passed in:
 
             //init repository
