@@ -1,5 +1,5 @@
 ### DelegateMapper
-DelegateMapper is a simple object-to-object mapper tool that I use primarily for mapping between the various objects that represent state in the different layers of my apps.
+DelegateMapper is a simple object-to-object mapper tool that I built primarily for mapping between the various objects that represent state in the different layers of my apps.
 
 **Example:**
 Say I have the following two objects representing the same entity, but in different layers of the app.
