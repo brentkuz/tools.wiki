@@ -1,7 +1,7 @@
 ## User Extensions
 
 This is a static class that I've used to extend the Principal and UserPrincipal classes in the .NET framework.
-_Note: This class has methods specific to the user attributes present in my works Active Directory._
+_Note: This class has methods specific to the user attributes present in my work's Active Directory._
 
 **Example:**
 
